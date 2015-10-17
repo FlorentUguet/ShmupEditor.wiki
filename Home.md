@@ -9,8 +9,8 @@ It's still in initial developpement state, so many changes will occur in the nex
 You'll be able to set up everything needed for your game to work. The Editor is developped with Qt to provide an easy-to-understand GUI, and the engine will be built with the SFML (it's now built with Qt for debugging purpose), to allow a small sized executable.
 
 ## Editable features
-* Players
-* Ennemies
+* [Players](https://github.com/FlorentUguet/ShmupEditor/wiki/Players)
+* [Ennemies](https://github.com/FlorentUguet/ShmupEditor/wiki/Ennemies)
 * Projectiles
 * Patterns
 * Levels
