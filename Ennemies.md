@@ -12,6 +12,7 @@ They are all the basic ennemy entities in the engine. They have simple patterns,
 * Sprite
 
 ## Code Example
+_Use this code in a JSON Parser_
 
 `{
    "health" : 150,
